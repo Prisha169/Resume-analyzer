@@ -1,18 +1,36 @@
-# React + Vite
+ Resume Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Overview
+Resume Analyzer is a web application built with **React + Vite** for the front-end and **Node.js** for the back-end.  
+It allows users to upload resumes and provides **personalized feedback**, visual insights, and suggestions for improvement. The app highlights strengths, identifies weaknesses, suggests improvements, and can filter resumes based on job descriptions or desired skills.
 
-Currently, two official plugins are available:
+Features
+- Upload resumes via **file upload, drag-and-drop, or folder upload**
+- Extracts key information from resumes:  
+  - Name, contact info  
+  - Skills and expertise  
+  - Education and experience
+- Provides **feedback and tips**:  
+  - Strengths: what is strong in the resume  
+  - Weaknesses: missing sections or unclear points  
+  - Suggestions: how to improve  
+  - Next trends: recommendations based on latest job market requirements
+- Generates **visual charts** for skills, experience, and other data
+- Filters resumes based on **job descriptions** or desired skills
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ Tech Stack
+- **Front-end:** React + Vite  
+- **Back-end:** Node.js  
+- **Visualizations:** Charts for skills, experience, etc.  
+- **Resume Formats Supported:** PDF, DOCX
 
-## React Compiler
+ Installation & Running Locally
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Front-end
+```bash
+cd frontend
+npm install
+npm run dev
+cd backend
+npm install
+node server.js
